@@ -43,7 +43,7 @@
 		"lisk-service-framework": "https://github.com/LiskHQ/lisk-service/raw/de2ee1ac988ebd2fb150e637647640b25635c6d6/framework/dist/lisk-service-framework-1.6.15.tgz",
 		"moment": "^2.29.4",
 		"signals": "^1.0.0",
-		"tar": "^6.1.11"
+		"tar": "^7.5.8"
 	},
 	"devDependencies": {
 		"@babel/preset-env": "^7.14.0",

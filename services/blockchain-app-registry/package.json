@@ -33,10 +33,10 @@
 		"bluebird": "^3.7.2",
 		"ioredis": "^5.3.2",
 		"lisk-service-framework": "https://github.com/LiskHQ/lisk-service/raw/de2ee1ac988ebd2fb150e637647640b25635c6d6/framework/dist/lisk-service-framework-1.6.15.tgz",
-		"lodash": "^4.17.21",
+		"lodash": "^4.17.23",
 		"node-fetch": "^2.6.1",
 		"octokit": "^3.1.2",
-		"tar": "^6.1.11"
+		"tar": "^7.5.8"
 	},
 	"devDependencies": {
 		"jest": "^29.7.0"
